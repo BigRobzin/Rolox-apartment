@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rolox - Premium Shortlet Apartments</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Rolox</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="properties.html">Properties</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="cta-btn" onclick="window.location.href='list-property.html'">List Property</button>
+        </nav>
+    </header>
+   
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Luxury Living Redefined</h1>
+            <p>Discover premium shortlet apartments in prime locations</p>
+        </div>
+    </section>
+
+    <div class="search-section">
+        <form class="search-form" id="search-form">
+            <div class="form-group">
+                <label>Location</label>
+                <input type="text" placeholder="Where are you going?" id="location-input">
+            </div>
+            <div class="form-group">
+                <label>Check-in</label>
+                <input type="date" id="checkin">
+            </div>
+            <div class="form-group">
+                <label>Check-out</label>
+                <input type="date" id="checkout">
+            </div>
+            <div class="form-group">
+                <label>Guests</label>
+                <select id="guests">
+                    <option>1 Guest</option>
+                    <option>2 Guests</option>
+                    <option>3 Guests</option>
+                    <option>4+ Guests</option>
+                </select>
+            </div>
+            <button type="submit" class="search-btn">Search</button>
+        </form>
+    </div>
+
+    <main class="container">
+        <h2 class="section-title">Featured Properties</h2>
+        <p class="section-subtitle">Handpicked luxury apartments for your perfect stay</p>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All Properties</button>
+            <button class="filter-btn" data-filter="1bed">1 Bedroom</button>
+            <button class="filter-btn" data-filter="2bed">2 Bedrooms</button>
+            <button class="filter-btn" data-filter="3bed">3+ Bedrooms</button>
+            <button class="filter-btn" data-filter="penthouse">Penthouse</button>
+        </div>
+
+        <div class="properties-grid" id="properties-grid">
+        </div>
+
+        <div style="text-align: center; margin-top: 40px;">
+            <a href="properties.html" class="cta-btn">View All Properties</a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <div class="footer-logo">Rolox</div>
+                <p class="footer-description">
+                    Rolox offers premium short-term apartment rentals in prime locations. Experience luxury living with the comfort of home.
+                </p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/rolox" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.twitter.com/rolox" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.linkedin.com/company/rolox" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.instagram.com/rolox" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div>
+                <h3 class="footer-heading">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="properties.html">Properties</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+           
+            <div>
+                <h3 class="footer-heading">Support</h3>
+                <ul class="footer-links">
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="booking-guide.html">Booking Guide</a></li>
+                    <li><a href="cancellation-policy.html">Cancellation Policy</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Rolox. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="property-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <img class="modal-image" id="modal-image" src="" alt="">
+                <button class="close-modal" id="close-modal">✕</button>
+            </div>
+            <div class="modal-body" id="modal-body">
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
