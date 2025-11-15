@@ -4,7 +4,7 @@ A modern, luxury short-term apartment rental website featuring elegant design, i
 Show Image
 
 
-🔗 **Live Demo:** [ShopHub on GitHub Pages](https://bigrobzin.github.io/Rolox-apartment/)
+🔗 **Live Demo:** [Rolox-aparment on GitHub Pages](https://bigrobzin.github.io/Rolox-apartment/)
 
 
 **Table of Contents**
@@ -529,3 +529,4 @@ Contact via email
 
 
 Note: This is a frontend demonstration project. All property listings, bookings, and information are simulated for demonstration purposes only. For production use, integrate with a proper backend system for data persistence, user authentication, and payment processing.
+
